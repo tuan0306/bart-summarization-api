@@ -45,7 +45,7 @@ Trước khi chạy, bạn cần đảm bảo máy tính đã cài đặt Python
    ```bash
    ssh -o StrictHostKeyChecking=no -p 443 -R0:localhost:8000 a.pinggy.io
    ```
-3. Tại phần Terminal của Google Colab hiện ra link có đuôi `.pinggy.link`, sao chép link này (Nếu muốn gọi Public API ngay trên Google Colab thì tại phần **Call Public API**, thay các chỗ `<YOUR PINGGY LINK>` bằng đường link vừa sao chép) **Lưu ý: Không tắt Terminal này**
+3. Tại phần Terminal của Google Colab hiện ra link có đuôi `.pinggy.link`, sao chép link này (Nếu muốn gọi Public API ngay trên Google Colab thì tại phần **Call Public API**, thay các chỗ `< YOUR PINGGY LINK >` bằng đường link vừa sao chép) **Lưu ý: Không tắt Terminal này**
 
 **Bước 2: Chạy kiểm thử tại máy tính cá nhân**
 1. Mở Terminal tại thư mục dự án trên máy tính
@@ -62,7 +62,7 @@ Trước khi chạy, bạn cần đảm bảo máy tính đã cài đặt Python
 * **Endpoint:** /
 * **Method:** GET
 * **Chức năng:** Trả về tổng quan về dự án và tác giả
-* **Ví dụ Requests:** `requests.get(<YOUR PINGGY LINK>)`
+* **Ví dụ Requests:** `requests.get(< YOUR PINGGY LINK >)`
 * **Ví dụ Respone:**
   ```json
   {
@@ -75,7 +75,7 @@ Trước khi chạy, bạn cần đảm bảo máy tính đã cài đặt Python
 * **Endpoint:** /health
 * **Method:** GET
 * **Chức năng:** Xác nhận server đang sống và mô hình AI đã được nạp vào bộ nhớ (RAM/GPU) thành công
-* **Ví dụ Requests:** `requests.get(<YOUR PINGGY LINK>/health)`
+* **Ví dụ Requests:** `requests.get(< YOUR PINGGY LINK >/health)`
 * **Ví dụ Respone:**
   ```json
   {
@@ -93,7 +93,7 @@ Trước khi chạy, bạn cần đảm bảo máy tính đã cài đặt Python
 * **Ví dụ Requests:**
   ```python
   import requests
-  url = "<YOUR PINGGY LINK>/generate"
+  url = "< YOUR PINGGY LINK >/generate"
   data = {
     "text": "The Eiffel Tower is a wrought-iron lattice tower on the Champ de Mars in Paris, France. It is named after the engineer Gustave Eiffel, whose company designed and built the tower. Constructed from 1887 to 1889 as the entrance to the 1889 World's Fair, it was initially criticized by some of France's leading artists and intellectuals for its design, but it has become a global cultural icon of France"
     }
