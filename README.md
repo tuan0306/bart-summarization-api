@@ -57,6 +57,17 @@ Trước khi chạy, bạn cần đảm bảo máy tính đã cài đặt Python
 
 ---
 
+## Quy định về dữ liệu đầu vào
+Để đảm bảo mô hình hoạt động chính xác và không gây quá tải hệ thống, vui lòng tuân thủ các quy định sau:
+
+* **Ngôn ngữ:** Chỉ hỗ trợ **Tiếng Anh (English)**. 
+* **Độ dài văn bản:**
+    * **Tối thiểu:** 20 ký tự (để có đủ thông tin tóm tắt).
+    * **Tối đa:** 5000 ký tự (để tối ưu hóa tốc độ xử lý của GPU và tránh lỗi tràn bộ nhớ).
+* **Định dạng:** Dữ liệu gửi lên phải là một đối tượng JSON có khóa (key) là `"text"`.
+
+---
+
 ## Hướng dẫn gọi API
 1. **Kiểm tra thông tin hệ thống**
 * **Endpoint:** /
