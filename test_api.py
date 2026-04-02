@@ -45,7 +45,7 @@ def main():
         print('Connection Error: The server appears to be turned off')
         print("Make sure Colab is still running and the Pinggy link is not down")
     except requests.exceptions.HTTPError as e:
-        print(f"HTTP Error: {e}")
+        print(f"HTTP Error: {e.response.json().get('detail')}")
     except Exception as e:
         print(f"Undertermined Error: {e}")
 
