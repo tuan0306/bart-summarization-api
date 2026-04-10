@@ -37,7 +37,7 @@ def main():
         print(f"Model Loaded: {result_health['model_load']}")
         print(f"Message: {result_health['message']}")
         
-        print('\nResult of GET /generate')
+        print('\nResult of POST /generate')
         print(f"Status: {result_generate['status']}")
         print(f"Summarized Document\n: {result_generate['summarized document']}")
         
