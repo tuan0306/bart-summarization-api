@@ -118,3 +118,6 @@ Trước khi chạy, bạn cần đảm bảo máy tính đã cài đặt Python
   "summarized document": "The Eiffel Tower was constructed from 1887 to 1889 as the entrance to the 1889 World's Fair. It is named after the engineer Gustave Eiffel, whose company designed and built the tower. It has since become a global cultural icon of France"
   }
   ``` 
+
+## Video Giới thiệu
+Xem Video tại đây: [https://drive.google.com/file/d/1coA4npgl-7px1arzQ56QLF77_a0ffcUx/view?usp=drive_link](https://drive.google.com/file/d/1coA4npgl-7px1arzQ56QLF77_a0ffcUx/view?usp=drive_link)
